@@ -130,7 +130,7 @@
 }
 .telt p {
   font-family: "Noto Sans", serif;
-  font-size: calc(var(--r1) * 1.2);
+  font-size: calc(var(--r1) * 1.3);
   text-transform: capitalize;
   text-align: left;
   padding: var(--r05);

@@ -1,4 +1,4 @@
-@media only screen and (max-width: 590px) {
+@media only screen and (max-width: 600px) {
   body .topbar > div {
     padding-left: 0;
     padding-right: 0;
@@ -117,15 +117,15 @@
 .topbar p {
   color: whitesmoke;
   display: inline-block;
-  font-size: calc(var(--r1) * 0.9);
+  font-size: var(--r1);
 }
 .lgs {
   margin: 0;
   float: right;
 }
 .lgs img {
-  width: calc(var(--r1) * 1.55);
-  height: calc(var(--r1) * 1.55);
+  width: calc(var(--r1) * 1.8);
+  height: calc(var(--r1) * 1.8);
   margin: var(--r05);
   float: right;
 }
