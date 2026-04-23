@@ -1,0 +1,50 @@
+{
+  "nav": {
+    "welcome": "Aspiring To A Great Startup..? WELCOME TO THE RIGHT PLACE!",
+    "english": "English",
+    "arabic": "العربية",
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "title": "Daman Solutions",
+    "subtitle": "Your Partner in Business Setup and Government Services",
+    "cta": "Get Started"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We provide comprehensive business setup solutions",
+    "businessSetup": "Business Setup",
+    "visaServices": "Visa Services",
+    "securityClearance": "Security Clearance",
+    "governmentServices": "Government Services"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "Daman Solutions is your trusted partner for business setup and government services in Dubai and the UAE."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Submit",
+    "sending": "Sending...",
+    "success": "Message Sent Successfully!",
+    "error": "Failed to Send Message, Please Try Again",
+    "serverError": "Server Error, Please Try Again",
+    "pleaseWait": "Please Wait..."
+  },
+  "footer": {
+    "rights": "All Rights Reserved",
+    "quickLinks": "Quick Links"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "samsungWarning": "Your browser (Samsung Internet) may not show this website's colors correctly in Dark Mode. Please choose 'light theme websites' or consider using Firefox, Microsoft Edge, or Google Chrome instead."
+  }
+}
